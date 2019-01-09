@@ -3,18 +3,6 @@ Introductory note! If you ever are confused about how to use a command, just typ
 
 Directory manipulation
 
-  - ls = list all content
-	Modified by -a; all content
-	-l long form of content
-		Contains access rights
-		Number of hard links (child directories)
-		Username of file owner
-		Name of group that owns file
-		File size in bytes
-		Date and time of file creation
-		File name
-	-t sort by time
-
  - ls = list all content
 	 - Modified by -a; all content
 	 - -l long form of content
@@ -27,7 +15,7 @@ Directory manipulation
 		 - File name
 	 - -t sort by time
 
-pwd = print working directory
+ - pwd = print working directory
 
  - cd = change directory
 	 - .. Goes up a directory
@@ -38,6 +26,7 @@ pwd = print working directory
  - cp = copy
 	 - 1st file, copy from
 	 - 2nd file, copy to
+	 - use ./ to move a file to your current directory.
 	 - Can overwrite files with this
 	 - Can copy multiple files from different directories to a single directory
 	 - *; Can copy all files in a directory to a new location
@@ -48,10 +37,13 @@ pwd = print working directory
 	 - Old_name new_name
  - rm = remove a file
 	 - Need to preface with -r to remove directories
+	 - add -f to force removal of critical files (very dangerous)
  - file = view what type of file a file is
 
 Redirection
 
+ - which = locating a file on your machine
+     - 'file' file name to be found
  - echo = displays something on screen
 	 - ".." a string of stuff
 	 - ".." >, moves string to a file

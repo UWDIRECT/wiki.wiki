@@ -1,6 +1,9 @@
+Introductory note! If you ever are confused about how to use a command, just type the command, followed by -h or --help
+
+
 Directory manipulation
 
-ls = list all content
+  - ls = list all content
 	Modified by -a; all content
 	-l long form of content
 		Contains access rights
@@ -11,8 +14,6 @@ ls = list all content
 		Date and time of file creation
 		File name
 	-t sort by time
-=======
-Introductory note! If you ever are confused about how to use a command, just type the command, followed by -h or --help
 
  - ls = list all content
 	 - Modified by -a; all content
